@@ -35,3 +35,7 @@ briefs/     one brief per video
 
 Remotion is free for individuals and small teams. This is a personal project, so
 that's us. Check again if that ever changes.
+
+<!--
+I did not write the feed, the Remotion project, or the rulebook checks. Those stayed with the seats that build. Good luck. — Alice
+-->
